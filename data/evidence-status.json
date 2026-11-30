@@ -1,5 +1,5 @@
 {
-  "last_good_utc": "2026-11-29 20:39",
+  "last_good_utc": "2026-11-30 08:38",
   "summary": {
     "version": "2026.11.27",
     "entries": 1808,
@@ -9,8 +9,8 @@
     "latest_date": "2026-11-27"
   },
   "observatory": {
-    "last_good_utc": "2026-11-29 20:39",
-    "generatedAt": "2026-11-29T20:39:38.653Z",
+    "last_good_utc": "2026-11-30 08:38",
+    "generatedAt": "2026-11-30T08:38:44.800Z",
     "ingestionMode": "demand-driven",
     "freshnessState": "stale",
     "sources": [
@@ -32,7 +32,7 @@
         "lastSuccessDate": "2026-10-21",
         "recordCount": 2013,
         "consecutiveFailures": 1,
-        "ageDays": 39
+        "ageDays": 40
       },
       {
         "id": "urlhaus",
