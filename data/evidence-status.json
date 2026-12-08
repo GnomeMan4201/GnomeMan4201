@@ -1,7 +1,7 @@
 {
-  "last_good_utc": "2026-12-08 02:14",
+  "last_good_utc": "2026-12-08 18:43",
   "summary": {
-    "version": "2026.12.07",
+    "version": "2026.12.08",
     "entries": 1815,
     "rejected": 0,
     "week": 5,
@@ -9,8 +9,8 @@
     "latest_date": "2026-12-07"
   },
   "observatory": {
-    "last_good_utc": "2026-12-08 02:14",
-    "generatedAt": "2026-12-08T02:14:51.283Z",
+    "last_good_utc": "2026-12-08 18:43",
+    "generatedAt": "2026-12-08T18:43:05.929Z",
     "ingestionMode": "demand-driven",
     "freshnessState": "stale",
     "sources": [
@@ -22,7 +22,7 @@
         "lastSuccessDate": "2026-11-22",
         "recordCount": 1789,
         "consecutiveFailures": 0,
-        "ageDays": 15
+        "ageDays": 16
       },
       {
         "id": "threatfox",
@@ -32,7 +32,7 @@
         "lastSuccessDate": "2026-10-21",
         "recordCount": 2013,
         "consecutiveFailures": 1,
-        "ageDays": 47
+        "ageDays": 48
       },
       {
         "id": "urlhaus",
