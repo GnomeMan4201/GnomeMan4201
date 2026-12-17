@@ -1,5 +1,5 @@
 {
-  "last_good_utc": "2026-12-17 06:03",
+  "last_good_utc": "2026-12-17 13:23",
   "summary": {
     "version": "2026.12.16",
     "entries": 1850,
@@ -9,8 +9,8 @@
     "latest_date": "2026-12-16"
   },
   "observatory": {
-    "last_good_utc": "2026-12-17 06:03",
-    "generatedAt": "2026-12-17T06:03:30.034Z",
+    "last_good_utc": "2026-12-17 13:23",
+    "generatedAt": "2026-12-17T13:23:12.518Z",
     "ingestionMode": "demand-driven",
     "freshnessState": "stale",
     "sources": [
