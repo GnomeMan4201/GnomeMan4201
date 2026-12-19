@@ -1,16 +1,16 @@
 {
-  "last_good_utc": "2026-12-18 22:08",
+  "last_good_utc": "2026-12-19 05:24",
   "summary": {
     "version": "2026.12.18",
     "entries": 1861,
     "rejected": 0,
-    "week": 38,
+    "week": 37,
     "latest_id": "CVE-2026-152070",
     "latest_date": "2026-12-18"
   },
   "observatory": {
-    "last_good_utc": "2026-12-18 22:08",
-    "generatedAt": "2026-12-18T22:08:39.819Z",
+    "last_good_utc": "2026-12-19 05:24",
+    "generatedAt": "2026-12-19T05:24:57.589Z",
     "ingestionMode": "demand-driven",
     "freshnessState": "stale",
     "sources": [
@@ -32,7 +32,7 @@
         "lastSuccessDate": "2026-10-21",
         "recordCount": 2013,
         "consecutiveFailures": 1,
-        "ageDays": 58
+        "ageDays": 59
       },
       {
         "id": "urlhaus",
@@ -42,7 +42,7 @@
         "lastSuccessDate": "2026-12-04",
         "recordCount": 500,
         "consecutiveFailures": 0,
-        "ageDays": 14
+        "ageDays": 15
       },
       {
         "id": "malwarebazaar",
@@ -52,7 +52,7 @@
         "lastSuccessDate": "2026-12-12",
         "recordCount": 100,
         "consecutiveFailures": 0,
-        "ageDays": 6
+        "ageDays": 7
       }
     ]
   }
