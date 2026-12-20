@@ -1,5 +1,5 @@
 {
-  "last_good_utc": "2026-12-19 21:27",
+  "last_good_utc": "2026-12-20 05:15",
   "summary": {
     "version": "2026.12.18",
     "entries": 1861,
@@ -9,8 +9,8 @@
     "latest_date": "2026-12-18"
   },
   "observatory": {
-    "last_good_utc": "2026-12-19 21:27",
-    "generatedAt": "2026-12-19T21:27:45.442Z",
+    "last_good_utc": "2026-12-20 05:15",
+    "generatedAt": "2026-12-20T05:15:16.553Z",
     "ingestionMode": "demand-driven",
     "freshnessState": "stale",
     "sources": [
@@ -32,7 +32,7 @@
         "lastSuccessDate": "2026-10-21",
         "recordCount": 2013,
         "consecutiveFailures": 1,
-        "ageDays": 59
+        "ageDays": 60
       },
       {
         "id": "urlhaus",
@@ -42,7 +42,7 @@
         "lastSuccessDate": "2026-12-04",
         "recordCount": 500,
         "consecutiveFailures": 0,
-        "ageDays": 15
+        "ageDays": 16
       },
       {
         "id": "malwarebazaar",
