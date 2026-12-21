@@ -12,7 +12,7 @@
 <text class="t" x="20" y="36">EVIDENCE SNAPSHOT</text>
 <text class="s" x="460" y="36" text-anchor="end">OK</text>
 <text class="k" x="20" y="74">source</text><text class="v" x="150" y="74">CISA KEV, catalog 2026.12.18</text><text class="k" x="20" y="98">entries</text><text class="v" x="150" y="98">1,861 valid, 0 rejected</text><text class="k" x="20" y="122">added in 7 days</text><text class="v" x="150" y="122">37</text><text class="k" x="20" y="146">latest</text><text class="v" x="150" y="146">CVE-2026-152070 (2026-12-18)</text>
-<text class="f" x="20" y="176">fetched 2026-12-21 05:51 UTC. measure first. attribute last.</text>
+<text class="f" x="20" y="176">fetched 2026-12-21 15:42 UTC. measure first. attribute last.</text>
 <path d="M20 195H460" stroke="#30363d" stroke-width="1"/>
 <text class="t" x="20" y="218">OBSERVATORY SNAPSHOT (STORED, NOT LIVE)</text>
 <text class="f" x="20" y="237">Older stored counts may differ from live CISA KEV.</text>
