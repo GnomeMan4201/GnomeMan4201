@@ -1,5 +1,5 @@
 {
-  "last_good_utc": "2026-12-23 06:12",
+  "last_good_utc": "2026-12-23 13:59",
   "summary": {
     "version": "2026.12.22",
     "entries": 1863,
@@ -9,8 +9,8 @@
     "latest_date": "2026-12-22"
   },
   "observatory": {
-    "last_good_utc": "2026-12-23 06:12",
-    "generatedAt": "2026-12-23T06:12:56.689Z",
+    "last_good_utc": "2026-12-23 13:59",
+    "generatedAt": "2026-12-23T13:59:53.346Z",
     "ingestionMode": "demand-driven",
     "freshnessState": "stale",
     "sources": [
@@ -48,11 +48,11 @@
         "id": "malwarebazaar",
         "name": "MalwareBazaar",
         "status": "STALE",
-        "lastSuccess": "2026-12-22T05:12:57.554Z",
-        "lastSuccessDate": "2026-12-22",
+        "lastSuccess": "2026-12-23T08:19:30.177Z",
+        "lastSuccessDate": "2026-12-23",
         "recordCount": 100,
         "consecutiveFailures": 0,
-        "ageDays": 1
+        "ageDays": 0
       }
     ]
   }
