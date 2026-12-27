@@ -1,5 +1,5 @@
 {
-  "last_good_utc": "2026-12-27 13:33",
+  "last_good_utc": "2026-12-27 22:25",
   "summary": {
     "version": "2026.12.23",
     "entries": 1867,
@@ -9,8 +9,8 @@
     "latest_date": "2026-12-23"
   },
   "observatory": {
-    "last_good_utc": "2026-12-27 13:33",
-    "generatedAt": "2026-12-27T13:33:26.263Z",
+    "last_good_utc": "2026-12-27 22:25",
+    "generatedAt": "2026-12-27T22:25:40.271Z",
     "ingestionMode": "demand-driven",
     "freshnessState": "stale",
     "sources": [
@@ -22,7 +22,7 @@
         "lastSuccessDate": "2026-11-22",
         "recordCount": 1789,
         "consecutiveFailures": 0,
-        "ageDays": 34
+        "ageDays": 35
       },
       {
         "id": "threatfox",
