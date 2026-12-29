@@ -1,16 +1,16 @@
 {
-  "last_good_utc": "2026-12-29 07:20",
+  "last_good_utc": "2026-12-29 20:06",
   "summary": {
-    "version": "2026.12.28",
-    "entries": 1870,
+    "version": "2026.12.29",
+    "entries": 1874,
     "rejected": 0,
-    "week": 9,
-    "latest_id": "CVE-2026-152654",
-    "latest_date": "2026-12-28"
+    "week": 13,
+    "latest_id": "CVE-2026-161211",
+    "latest_date": "2026-12-29"
   },
   "observatory": {
-    "last_good_utc": "2026-12-29 07:20",
-    "generatedAt": "2026-12-29T07:20:22.095Z",
+    "last_good_utc": "2026-12-29 20:06",
+    "generatedAt": "2026-12-29T20:06:42.351Z",
     "ingestionMode": "demand-driven",
     "freshnessState": "stale",
     "sources": [
@@ -22,7 +22,7 @@
         "lastSuccessDate": "2026-11-22",
         "recordCount": 1789,
         "consecutiveFailures": 0,
-        "ageDays": 36
+        "ageDays": 37
       },
       {
         "id": "threatfox",
@@ -52,7 +52,7 @@
         "lastSuccessDate": "2026-12-23",
         "recordCount": 100,
         "consecutiveFailures": 0,
-        "ageDays": 5
+        "ageDays": 6
       }
     ]
   }
