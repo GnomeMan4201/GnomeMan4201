@@ -1,5 +1,5 @@
 {
-  "last_good_utc": "2027-01-01 07:10",
+  "last_good_utc": "2027-01-01 19:58",
   "summary": {
     "version": "2026.12.31",
     "entries": 1883,
@@ -9,15 +9,15 @@
     "latest_date": "2026-12-31"
   },
   "observatory": {
-    "last_good_utc": "2027-01-01 07:10",
-    "generatedAt": "2027-01-01T07:10:06.597Z",
+    "last_good_utc": "2027-01-01 19:58",
+    "generatedAt": "2027-01-01T19:59:01.616Z",
     "ingestionMode": "demand-driven",
     "freshnessState": "stale",
     "sources": [
       {
         "id": "cisa-kev",
         "name": "CISA KEV",
-        "status": "OK",
+        "status": "STALE",
         "lastSuccess": "2027-01-01T06:52:38.996Z",
         "lastSuccessDate": "2027-01-01",
         "recordCount": 1882,
