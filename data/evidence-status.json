@@ -1,5 +1,5 @@
 {
-  "last_good_utc": "2026-12-31 19:57",
+  "last_good_utc": "2027-01-01 07:10",
   "summary": {
     "version": "2026.12.31",
     "entries": 1883,
@@ -9,50 +9,50 @@
     "latest_date": "2026-12-31"
   },
   "observatory": {
-    "last_good_utc": "2026-12-31 19:57",
-    "generatedAt": "2026-12-31T19:57:24.245Z",
+    "last_good_utc": "2027-01-01 07:10",
+    "generatedAt": "2027-01-01T07:10:06.597Z",
     "ingestionMode": "demand-driven",
     "freshnessState": "stale",
     "sources": [
       {
         "id": "cisa-kev",
         "name": "CISA KEV",
-        "status": "STALE",
-        "lastSuccess": "2026-11-22T17:25:25.240Z",
-        "lastSuccessDate": "2026-11-22",
-        "recordCount": 1789,
+        "status": "OK",
+        "lastSuccess": "2027-01-01T06:52:38.996Z",
+        "lastSuccessDate": "2027-01-01",
+        "recordCount": 1882,
         "consecutiveFailures": 0,
-        "ageDays": 39
+        "ageDays": 0
       },
       {
         "id": "threatfox",
         "name": "ThreatFox",
         "status": "STALE",
-        "lastSuccess": "2026-10-21T04:53:15.702Z",
-        "lastSuccessDate": "2026-10-21",
-        "recordCount": 2013,
-        "consecutiveFailures": 1,
-        "ageDays": 71
+        "lastSuccess": "2027-01-01T06:48:06.847Z",
+        "lastSuccessDate": "2027-01-01",
+        "recordCount": 2228,
+        "consecutiveFailures": 0,
+        "ageDays": 0
       },
       {
         "id": "urlhaus",
         "name": "URLhaus",
         "status": "STALE",
-        "lastSuccess": "2026-12-22T05:12:56.954Z",
-        "lastSuccessDate": "2026-12-22",
+        "lastSuccess": "2027-01-01T06:48:04.275Z",
+        "lastSuccessDate": "2027-01-01",
         "recordCount": 500,
         "consecutiveFailures": 0,
-        "ageDays": 9
+        "ageDays": 0
       },
       {
         "id": "malwarebazaar",
         "name": "MalwareBazaar",
         "status": "STALE",
-        "lastSuccess": "2026-12-23T08:19:30.177Z",
-        "lastSuccessDate": "2026-12-23",
+        "lastSuccess": "2027-01-01T06:48:05.699Z",
+        "lastSuccessDate": "2027-01-01",
         "recordCount": 100,
         "consecutiveFailures": 0,
-        "ageDays": 8
+        "ageDays": 0
       }
     ]
   }
