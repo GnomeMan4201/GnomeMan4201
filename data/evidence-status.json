@@ -1,5 +1,5 @@
 {
-  "last_good_utc": "2027-01-02 06:41",
+  "last_good_utc": "2027-01-02 18:31",
   "summary": {
     "version": "2026.12.31",
     "entries": 1883,
@@ -9,8 +9,8 @@
     "latest_date": "2026-12-31"
   },
   "observatory": {
-    "last_good_utc": "2027-01-02 06:41",
-    "generatedAt": "2027-01-02T06:41:33.347Z",
+    "last_good_utc": "2027-01-02 18:31",
+    "generatedAt": "2027-01-02T18:31:39.212Z",
     "ingestionMode": "demand-driven",
     "freshnessState": "stale",
     "sources": [
@@ -22,7 +22,7 @@
         "lastSuccessDate": "2027-01-01",
         "recordCount": 1882,
         "consecutiveFailures": 0,
-        "ageDays": 0
+        "ageDays": 1
       },
       {
         "id": "threatfox",
@@ -32,7 +32,7 @@
         "lastSuccessDate": "2027-01-01",
         "recordCount": 2228,
         "consecutiveFailures": 0,
-        "ageDays": 0
+        "ageDays": 1
       },
       {
         "id": "urlhaus",
@@ -42,7 +42,7 @@
         "lastSuccessDate": "2027-01-01",
         "recordCount": 500,
         "consecutiveFailures": 0,
-        "ageDays": 0
+        "ageDays": 1
       },
       {
         "id": "malwarebazaar",
@@ -52,7 +52,7 @@
         "lastSuccessDate": "2027-01-01",
         "recordCount": 100,
         "consecutiveFailures": 0,
-        "ageDays": 0
+        "ageDays": 1
       }
     ]
   }
